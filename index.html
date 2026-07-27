@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahil Hassan — Full Stack Developer, AI Engineer & Blockchain Developer. Building scalable web applications, AI-powered systems, and blockchain solutions. Open to internships and software engineering roles.">
+  <meta name="keywords" content="Rahil Hassan, Full Stack Developer, AI Engineer, Blockchain Developer, React, Node.js, Python, Machine Learning, MediChain, Bengaluru, portfolio">
+  <meta name="author" content="Rahil Hassan">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rahil Hassan — Full Stack · AI · Blockchain">
+  <meta property="og:description" content="Building software that solves real problems. Full Stack Developer, AI Engineer & Blockchain Developer based in Bengaluru.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="profile.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rahil Hassan — Full Stack · AI · Blockchain">
+  <meta name="twitter:description" content="Building software that solves real problems.">
+
+  <title>Rahil Hassan — Full Stack · AI · Blockchain Developer</title>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rahil Hassan",
+    "jobTitle": "Full Stack Developer & AI Engineer",
+    "email": "rahilhassan5697@gmail.com",
+    "url": "https://github.com/RAHIL631",
+    "sameAs": [
+      "https://www.linkedin.com/in/rahil-hassan-94327629a",
+      "https://github.com/RAHIL631"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Vemana Institute of Technology"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">RH</div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      <p class="loader-text">Loading portfolio…</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <span class="logo-text">RH</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu" role="menubar">
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#education" class="nav-link" role="menuitem">Education</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="https://drive.google.com/file/d/1qeFFd4S-bsp6LgysNg8u_4mFJfclB31n/view?usp=drive_link" target="_blank" class="btn-resume" id="navResumeBtn" rel="noopener">
+          Resume <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero" aria-label="Introduction">
+    <div class="hero-bg">
+      <div class="hero-mesh"></div>
+      <div class="hero-gradient-orb orb-1"></div>
+      <div class="hero-gradient-orb orb-2"></div>
+      <div class="hero-gradient-orb orb-3"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-left" data-reveal="left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Open to Internships &amp; Full-Time Roles
+        </div>
+
+        <h1 class="hero-headline">
+          Building Software<br>
+          <span class="headline-gradient">That Solves</span><br>
+          Real Problems.
+        </h1>
+
+        <div class="hero-roles">
+          <span class="role-static">I'm a </span>
+          <span class="role-typed" id="typingText">Full Stack Developer</span>
+          <span class="role-cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          Currently pursuing Computer Science Engineering with Data Science at VIT Bengaluru.
+          Building scalable web applications, AI-powered systems, and blockchain solutions
+          that make a tangible difference.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary magnetic" id="heroViewWork">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="https://drive.google.com/file/d/1qeFFd4S-bsp6LgysNg8u_4mFJfclB31n/view?usp=drive_link" target="_blank" class="btn-ghost magnetic" id="heroResume" rel="noopener">
+            <span>Download Resume</span>
+            <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/RAHIL631" target="_blank" aria-label="GitHub" rel="noopener"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rahil-hassan-94327629a" target="_blank" aria-label="LinkedIn" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:rahilhassan5697@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-right" data-reveal="right">
+        <div class="hero-visual">
+          <div class="visual-orb"></div>
+          <div class="profile-frame">
+            <img src="profile.jpg" alt="Rahil Hassan — Full Stack & AI Developer" class="profile-img">
+          </div>
+          <!-- Floating tech icons -->
+          <div class="tech-float tech-float-1" style="--angle: 0deg">
+            <i class="devicon-react-original colored"></i>
+          </div>
+          <div class="tech-float tech-float-2" style="--angle: 45deg">
+            <i class="devicon-nodejs-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-3" style="--angle: 90deg">
+            <i class="devicon-python-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-4" style="--angle: 135deg">
+            <i class="devicon-java-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-5" style="--angle: 180deg">
+            <i class="devicon-mongodb-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-6" style="--angle: 225deg">
+            <i class="devicon-docker-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-7" style="--angle: 270deg">
+            <i class="devicon-git-plain colored"></i>
+          </div>
+          <div class="tech-float tech-float-8" style="--angle: 315deg">
+            <i class="fa-brands fa-ethereum" style="color: #627EEA;"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAR ===================== -->
+  <div class="stats-bar" aria-label="Key statistics">
+    <div class="stats-container">
+      <div class="stat-item" data-reveal="up">
+        <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-reveal="up" style="--delay: 0.1s">
+        <span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-reveal="up" style="--delay: 0.2s">
+        <span class="stat-number" data-count="1">0</span>
+        <span class="stat-label">Internship</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-reveal="up" style="--delay: 0.3s">
+        <span class="stat-icon"><i class="devicon-oracle-original colored"></i></span>
+        <span class="stat-label">Oracle Certified</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section about alt-bg" aria-label="About Me">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Who I Am</span>
+        <h2 class="section-title">The Person Behind the Code</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-col" data-reveal="left">
+          <div class="about-image-wrapper">
+            <div class="about-blob"></div>
+            <div class="about-img-frame">
+              <img src="profile.jpg" alt="Rahil Hassan" class="about-img">
+            </div>
+
+          </div>
+        </div>
+
+        <div class="about-content" data-reveal="right">
+          <p class="about-intro">
+            I'm a Computer Science student who doesn't just study technology — I obsess over it.
+            From my first "Hello World" to building a blockchain-powered healthcare platform,
+            every project has been driven by one question: <em>can software actually solve this problem?</em>
+          </p>
+          <p class="about-body">
+            What started as curiosity turned into a genuine love for the full stack — not just writing
+            frontend or stitching APIs, but understanding the entire system: why the database schema matters,
+            how a smart contract changes trust dynamics, why an ML model needs explainability to be
+            useful in healthcare. I care about the <strong>why</strong>, not just the how.
+          </p>
+          <p class="about-body">
+            My internship at Vaidsys Technologies showed me what real-world data science looks like —
+            messy data, business constraints, and the pressure to deliver insights that actually
+            change decisions. I loved every second of it.
+          </p>
+          <p class="about-body">
+            Right now I'm deep in full-stack development, AI systems, and Web3. My goal is to
+            join a team building products that matter — and grow into an engineer who
+            can own systems end-to-end, from architecture to deployment.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Bengaluru, India</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>B.E. CSE with Data Science, VIT (2023–2027)</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <span>Data Science Intern @ Vaidsys Technologies</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>Oracle Cloud GenAI Professional Certified</span>
+            </div>
+          </div>
+
+          <div class="about-milestones">
+            <div class="milestone-card">
+              <div class="milestone-icon"><i class="fa-solid fa-user-graduate"></i></div>
+              <h4>Student</h4>
+              <p>Building CS & AI foundations at VIT</p>
+            </div>
+            <div class="milestone-card">
+              <div class="milestone-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <h4>Intern</h4>
+              <p>Real-world data science at Vaidsys</p>
+            </div>
+            <div class="milestone-card">
+              <div class="milestone-icon"><i class="fa-solid fa-rocket"></i></div>
+              <h4>Builder</h4>
+              <p>Creating impactful AI & blockchain solutions</p>
+            </div>
+            <div class="milestone-card">
+              <div class="milestone-icon"><i class="fa-solid fa-microscope"></i></div>
+              <h4>Learner</h4>
+              <p>Exploring NLP, Web3, and system design</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills" class="section skills" aria-label="Skills" style="background:var(--bg);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">What I Work With</span>
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+      </div>
+
+      <div class="skills-filter" data-reveal="up" role="tablist" aria-label="Filter skills by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        <button class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+        <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
+        <button class="filter-btn" data-filter="blockchain" role="tab" aria-selected="false">Blockchain</button>
+        <button class="filter-btn" data-filter="cloud" role="tab" aria-selected="false">Cloud &amp; Tools</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid" data-reveal="up">
+
+        <!-- Programming -->
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-python-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Python</h4>
+            <span class="skill-level expert">Expert</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-java-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Java</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="frontend">
+          <div class="skill-card-icon"><i class="devicon-javascript-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>JavaScript</h4>
+            <span class="skill-level expert">Expert</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="frontend">
+          <div class="skill-card-icon"><i class="devicon-react-original colored"></i></div>
+          <div class="skill-card-body">
+            <h4>React</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="frontend">
+          <div class="skill-card-icon"><i class="devicon-html5-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>HTML / CSS</h4>
+            <span class="skill-level expert">Expert</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-nodejs-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Node.js</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-express-original" style="color:#111827;"></i></div>
+          <div class="skill-card-body">
+            <h4>Express.js</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-mongodb-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>MongoDB</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon"><i class="devicon-mysql-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>SQL / MySQL</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="ai">
+          <div class="skill-card-icon" style="color: #2563EB;"><i class="fa-solid fa-brain"></i></div>
+          <div class="skill-card-body">
+            <h4>Machine Learning</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="ai">
+          <div class="skill-card-icon"><i class="devicon-scikitlearn-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Scikit-Learn</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="ai">
+          <div class="skill-card-icon"><i class="devicon-pandas-original colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Pandas / NumPy</h4>
+            <span class="skill-level expert">Expert</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="ai">
+          <div class="skill-card-icon" style="color: #7C3AED;"><i class="fa-solid fa-network-wired"></i></div>
+          <div class="skill-card-body">
+            <h4>Deep Learning / NLP</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="blockchain">
+          <div class="skill-card-icon" style="color: #627EEA;"><i class="fa-brands fa-ethereum"></i></div>
+          <div class="skill-card-body">
+            <h4>Ethereum / Solidity</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="blockchain">
+          <div class="skill-card-icon" style="color: #06B6D4;"><i class="fa-solid fa-cube"></i></div>
+          <div class="skill-card-body">
+            <h4>Smart Contracts</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="blockchain">
+          <div class="skill-card-icon" style="color: #7C3AED;"><i class="fa-solid fa-database"></i></div>
+          <div class="skill-card-body">
+            <h4>IPFS</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="cloud">
+          <div class="skill-card-icon"><i class="devicon-docker-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Docker</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="cloud">
+          <div class="skill-card-icon"><i class="devicon-oracle-original colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Oracle Cloud</h4>
+            <span class="skill-level intermediate">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="cloud">
+          <div class="skill-card-icon"><i class="devicon-git-plain colored"></i></div>
+          <div class="skill-card-body">
+            <h4>Git / GitHub</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="backend">
+          <div class="skill-card-icon" style="color: #2563EB;"><i class="fa-solid fa-server"></i></div>
+          <div class="skill-card-body">
+            <h4>REST APIs</h4>
+            <span class="skill-level advanced">Advanced</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects" class="section projects" aria-label="Featured Projects" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Each project is a real problem I cared enough to solve.</p>
+      </div>
+
+      <!-- FEATURED: MediChain -->
+      <div class="project-featured-card" data-reveal="up" id="medichain-card">
+        <div class="featured-badge">
+          <i class="fa-solid fa-star"></i> Featured Project
+        </div>
+        <div class="project-featured-inner">
+          <div class="project-featured-visual">
+            <div class="project-visual-bg">
+              <img src="medichain.png" alt="MediChain blockchain healthcare dashboard" class="project-mockup-img">
+            </div>
+            <div class="project-stats-row">
+              <div class="p-stat"><span class="p-stat-num" data-count="3">0</span><span class="p-stat-unit">+</span><span class="p-stat-label">Roles</span></div>
+              <div class="p-stat"><span class="p-stat-num" data-count="100">0</span><span class="p-stat-unit">%</span><span class="p-stat-label">On-chain records</span></div>
+              <div class="p-stat"><span class="p-stat-num" data-count="5">0</span><span class="p-stat-label">Core modules</span></div>
+            </div>
+          </div>
+
+          <div class="project-featured-content">
+            <div class="project-meta">
+              <span class="project-year">2024 — 2025</span>
+              <span class="project-type">Major Project</span>
+            </div>
+            <h3 class="project-title">MediChain</h3>
+            <p class="project-tagline">Blockchain-powered healthcare records with AI-driven clinical decision support.</p>
+            <p class="project-desc">
+              Traditional healthcare suffers from fragmented records, data breaches, and zero patient ownership.
+              MediChain puts patient data on IPFS with Ethereum smart contracts, ensuring tamper-proof, 
+              privacy-preserving medical records. The integrated AI Clinical Decision Support System (CDSS) 
+              provides drug interaction checks and prescription validation in real time.
+            </p>
+
+            <div class="project-features-list">
+              <div class="pf-item"><i class="fa-solid fa-check-circle"></i> Role-based access: Patient, Doctor, Pharmacist</div>
+              <div class="pf-item"><i class="fa-solid fa-check-circle"></i> IPFS + Ethereum for tamper-proof record storage</div>
+              <div class="pf-item"><i class="fa-solid fa-check-circle"></i> AI CDSS for drug interaction & prescription validation</div>
+              <div class="pf-item"><i class="fa-solid fa-check-circle"></i> Prescription lifecycle management on-chain</div>
+              <div class="pf-item"><i class="fa-solid fa-check-circle"></i> Adherence timeline & patient dashboard</div>
+            </div>
+
+            <div class="project-tech-chips">
+              <span class="chip chip-react"><i class="devicon-react-original"></i> React</span>
+              <span class="chip chip-node"><i class="devicon-nodejs-plain"></i> Node.js</span>
+              <span class="chip chip-eth"><i class="fa-brands fa-ethereum"></i> Ethereum</span>
+              <span class="chip chip-mongo"><i class="devicon-mongodb-plain"></i> MongoDB</span>
+              <span class="chip chip-python"><i class="devicon-python-plain"></i> Python AI</span>
+              <span class="chip chip-ipfs"><i class="fa-solid fa-database"></i> IPFS</span>
+            </div>
+
+            <div class="project-links-row">
+              <a href="https://github.com/RAHIL631" target="_blank" class="btn-project-gh" rel="noopener">
+                <i class="fa-brands fa-github"></i> View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projects Grid Row -->
+      <div class="projects-grid">
+
+        <!-- AI Earthquake Alert System -->
+        <div class="project-card tilt-card" data-reveal="up" style="--delay: 0s">
+          <div class="project-card-img-wrap">
+            <img src="earthquake.png" alt="AI Earthquake Alert System dashboard" class="project-card-img" loading="lazy">
+            <div class="project-card-img-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-year-sm">2024</span>
+              <span class="project-impact">40% faster alerts</span>
+            </div>
+            <h3>AI Earthquake Alert System</h3>
+            <p>ML-powered real-time seismic analysis with geo-location based alerts. Processes live USGS data streams to predict earthquakes and dispatch targeted warnings before tremors reach populated areas.</p>
+            <div class="project-card-features">
+              <span><i class="fa-solid fa-bolt"></i> Real-time seismic processing</span>
+              <span><i class="fa-solid fa-map-pin"></i> Geo-targeted alerts</span>
+              <span><i class="fa-solid fa-chart-line"></i> 85% prediction accuracy</span>
+            </div>
+            <div class="project-card-chips">
+              <span class="chip-sm">Python</span>
+              <span class="chip-sm">ML</span>
+              <span class="chip-sm">FastAPI</span>
+              <span class="chip-sm">Docker</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/RAHIL631/AI-Earthquake-Alert-System-India" target="_blank" class="btn-card-gh" rel="noopener">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- BookMyShow Clone -->
+        <div class="project-card tilt-card" data-reveal="up" style="--delay: 0.1s">
+          <div class="project-card-img-wrap">
+            <img src="bookmyshow.png" alt="BookMyShow clone ticket booking platform" class="project-card-img" loading="lazy">
+            <div class="project-card-img-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-year-sm">2024</span>
+              <span class="project-impact">Full-stack clone</span>
+            </div>
+            <h3>BookMyShow Clone</h3>
+            <p>A production-grade ticket booking platform with real-time seat selection, payment integration, and admin dashboard. Built the complete stack — from seat-locking logic to booking confirmation emails.</p>
+            <div class="project-card-features">
+              <span><i class="fa-solid fa-bolt"></i> Real-time seat locking</span>
+              <span><i class="fa-solid fa-credit-card"></i> Payment integration</span>
+              <span><i class="fa-solid fa-gauge-high"></i> Admin dashboard</span>
+            </div>
+            <div class="project-card-chips">
+              <span class="chip-sm">React</span>
+              <span class="chip-sm">Node.js</span>
+              <span class="chip-sm">MongoDB</span>
+              <span class="chip-sm">Express</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/RAHIL631" target="_blank" class="btn-card-gh" rel="noopener">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Airlume -->
+        <div class="project-card tilt-card" data-reveal="up" style="--delay: 0.2s">
+          <div class="project-card-img-wrap">
+            <img src="airlume.png" alt="Airlume AI air quality monitoring dashboard" class="project-card-img" loading="lazy">
+            <div class="project-card-img-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-year-sm">2024</span>
+              <span class="project-impact">IoT + AI</span>
+            </div>
+            <h3>Airlume — AI Air Monitor</h3>
+            <p>Smart air quality monitoring system that leverages AI to detect, analyze, and visualize environmental pollutants in real time. Provides actionable health alerts and historical trend analysis.</p>
+            <div class="project-card-features">
+              <span><i class="fa-solid fa-bolt"></i> Real-time AQI tracking</span>
+              <span><i class="fa-solid fa-bell"></i> Health-based alerts</span>
+              <span><i class="fa-solid fa-chart-area"></i> Trend analysis</span>
+            </div>
+            <div class="project-card-chips">
+              <span class="chip-sm">Python</span>
+              <span class="chip-sm">AI</span>
+              <span class="chip-sm">IoT</span>
+              <span class="chip-sm">Data Viz</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/RAHIL631/airlume" target="_blank" class="btn-card-gh" rel="noopener">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cars Sales Dashboard -->
+        <div class="project-card tilt-card" data-reveal="up" style="--delay: 0.3s">
+          <div class="project-card-img-wrap">
+            <img src="earthquake.png" alt="Cars Sales Dashboard data visualization" class="project-card-img" loading="lazy" style="filter:hue-rotate(180deg) saturate(0.7);">
+            <div class="project-card-img-overlay"></div>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-meta">
+              <span class="project-year-sm">2023</span>
+              <span class="project-impact">BI &amp; Analytics</span>
+            </div>
+            <h3>Cars Sales Dashboard</h3>
+            <p>Interactive business intelligence dashboard for visualizing car sales data, identifying performance trends, and optimizing dealership inventory — built from raw CSV to production insights.</p>
+            <div class="project-card-features">
+              <span><i class="fa-solid fa-bolt"></i> Interactive filters</span>
+              <span><i class="fa-solid fa-magnifying-glass-chart"></i> Trend detection</span>
+              <span><i class="fa-solid fa-boxes-stacked"></i> Inventory insights</span>
+            </div>
+            <div class="project-card-chips">
+              <span class="chip-sm">Data Viz</span>
+              <span class="chip-sm">Analytics</span>
+              <span class="chip-sm">Python</span>
+              <span class="chip-sm">Pandas</span>
+            </div>
+            <div class="project-card-actions">
+              <a href="https://github.com/RAHIL631/CARS-SALES-DASHBOARD" target="_blank" class="btn-card-gh" rel="noopener">
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="projects-cta" data-reveal="up">
+        <a href="https://github.com/RAHIL631" target="_blank" class="btn-ghost" rel="noopener">
+          <i class="fa-brands fa-github"></i> View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="section experience" aria-label="Professional Experience" style="background:var(--bg);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Work History</span>
+        <h2 class="section-title">Professional Experience</h2>
+      </div>
+
+      <div class="timeline" data-reveal="up">
+        <div class="timeline-track"></div>
+
+        <div class="timeline-item-exp">
+          <div class="timeline-dot"></div>
+          <div class="exp-card">
+            <div class="exp-card-header">
+              <div class="exp-company-badge">W</div>
+              <div class="exp-header-info">
+                <h3 class="exp-role">Data Science Intern</h3>
+                <h4 class="exp-company">Vaidsys Technologies</h4>
+                <div class="exp-meta">
+                  <span class="exp-date"><i class="fa-regular fa-calendar"></i> 2025</span>
+                  <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Bengaluru, India</span>
+                </div>
+              </div>
+              <a href="https://drive.google.com/file/d/1GBVhbltW9MNYNFOgB-N-aj04APzZPVdd/view" target="_blank" class="exp-letter-link" rel="noopener">
+                <i class="fa-solid fa-file-contract"></i> Internship Letter
+              </a>
+            </div>
+
+            <div class="exp-card-body">
+              <div class="exp-achievements">
+                <div class="exp-achievement">
+                  <div class="exp-achievement-icon"><i class="fa-solid fa-database"></i></div>
+                  <div>
+                    <strong>Data Preprocessing &amp; EDA</strong>
+                    <p>Cleaned and analyzed large, messy datasets — uncovering patterns that shaped key business decisions. Built reusable preprocessing pipelines reducing manual work.</p>
+                  </div>
+                </div>
+                <div class="exp-achievement">
+                  <div class="exp-achievement-icon"><i class="fa-solid fa-robot"></i></div>
+                  <div>
+                    <strong>ML Model Development</strong>
+                    <p>Built, tuned, and deployed predictive models achieving <strong>85%+ accuracy</strong> on core business metrics. Evaluated multiple algorithms to find the optimal solution.</p>
+                  </div>
+                </div>
+                <div class="exp-achievement">
+                  <div class="exp-achievement-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                  <div>
+                    <strong>Business Insights &amp; Communication</strong>
+                    <p>Translated complex data findings into executive-ready recommendations that drove strategic initiatives across teams.</p>
+                  </div>
+                </div>
+                <div class="exp-achievement">
+                  <div class="exp-achievement-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                  <div>
+                    <strong>Process Automation</strong>
+                    <p>Improved data processing efficiency by <strong>30%</strong> through automated pipelines, eliminating repetitive manual tasks.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="exp-metrics">
+                <div class="exp-metric"><span>85%+</span><p>Model accuracy</p></div>
+                <div class="exp-metric"><span>30%</span><p>Efficiency gain</p></div>
+                <div class="exp-metric"><span>∞</span><p>Learning packed in weeks</p></div>
+              </div>
+
+              <div class="exp-tech">
+                <span>Python</span><span>Pandas</span><span>Scikit-Learn</span><span>SQL</span><span>NumPy</span><span>Matplotlib</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GITHUB ===================== -->
+  <section id="github" class="section github-section" aria-label="GitHub Activity" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Open Source</span>
+        <h2 class="section-title">GitHub Activity</h2>
+        <p class="section-subtitle">Building in public, one commit at a time.</p>
+      </div>
+
+
+      <div class="github-grid" data-reveal="up">
+
+        <!-- Stats Card -->
+        <div class="github-stats-card">
+          <div class="gh-card-header">
+            <i class="fa-brands fa-github gh-card-icon"></i>
+            <span>Rahil Hassan's GitHub Stats</span>
+          </div>
+          <div class="gh-stats-list">
+            <div class="gh-stat-row">
+              <span class="gh-stat-label"><i class="fa-solid fa-fire" style="color:var(--copper);"></i> Total Commits</span>
+              <span class="gh-stat-val">200+</span>
+            </div>
+            <div class="gh-stat-row">
+              <span class="gh-stat-label"><i class="fa-solid fa-code-branch" style="color:var(--teal);"></i> Repositories</span>
+              <span class="gh-stat-val">15+</span>
+            </div>
+            <div class="gh-stat-row">
+              <span class="gh-stat-label"><i class="fa-solid fa-star" style="color:var(--gold);"></i> Stars Earned</span>
+              <span class="gh-stat-val">10+</span>
+            </div>
+            <div class="gh-stat-row">
+              <span class="gh-stat-label"><i class="fa-solid fa-circle-dot" style="color:var(--green);"></i> Pull Requests</span>
+              <span class="gh-stat-val">20+</span>
+            </div>
+            <div class="gh-stat-row">
+              <span class="gh-stat-label"><i class="fa-solid fa-users" style="color:#8EA4EE;"></i> Total Contributions</span>
+              <span class="gh-stat-val">300+</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Languages Card -->
+        <div class="github-langs-card">
+          <div class="gh-card-header">
+            <i class="fa-solid fa-chart-pie gh-card-icon"></i>
+            <span>Most Used Languages</span>
+          </div>
+          <div class="gh-langs-list">
+            <div class="gh-lang-item">
+              <div class="gh-lang-info"><span class="gh-lang-dot" style="background:#3776AB;"></span><span>Python</span></div>
+              <div class="gh-lang-bar-wrap"><div class="gh-lang-bar" style="--lw:48%; background:#3776AB;"></div></div>
+              <span class="gh-lang-pct">48%</span>
+            </div>
+            <div class="gh-lang-item">
+              <div class="gh-lang-info"><span class="gh-lang-dot" style="background:#F7DF1E;"></span><span>JavaScript</span></div>
+              <div class="gh-lang-bar-wrap"><div class="gh-lang-bar" style="--lw:25%; background:#F7DF1E;"></div></div>
+              <span class="gh-lang-pct">25%</span>
+            </div>
+            <div class="gh-lang-item">
+              <div class="gh-lang-info"><span class="gh-lang-dot" style="background:#61DAFB;"></span><span>React / JSX</span></div>
+              <div class="gh-lang-bar-wrap"><div class="gh-lang-bar" style="--lw:12%; background:#61DAFB;"></div></div>
+              <span class="gh-lang-pct">12%</span>
+            </div>
+            <div class="gh-lang-item">
+              <div class="gh-lang-info"><span class="gh-lang-dot" style="background:#B07219;"></span><span>Java</span></div>
+              <div class="gh-lang-bar-wrap"><div class="gh-lang-bar" style="--lw:8%; background:#B07219;"></div></div>
+              <span class="gh-lang-pct">8%</span>
+            </div>
+            <div class="gh-lang-item">
+              <div class="gh-lang-info"><span class="gh-lang-dot" style="background:#E34F26;"></span><span>HTML / CSS</span></div>
+              <div class="gh-lang-bar-wrap"><div class="gh-lang-bar" style="--lw:7%; background:#E34F26;"></div></div>
+              <span class="gh-lang-pct">7%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contribution Heatmap -->
+      <div class="github-contrib" data-reveal="up">
+        <div class="gh-card-header">
+          <i class="fa-solid fa-calendar-days gh-card-icon"></i>
+          <span>Contribution Activity — 2024</span>
+          <a href="https://github.com/RAHIL631" target="_blank" class="gh-profile-link" rel="noopener">
+            View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+        <div class="gh-contrib-grid" id="ghContribGrid"></div>
+        <div class="gh-contrib-legend">
+          <span style="color:var(--text-muted);font-size:0.75rem;">Less</span>
+          <div class="gh-legend-dot" style="background:var(--surface-3);"></div>
+          <div class="gh-legend-dot" style="background:rgba(201,151,58,0.25);"></div>
+          <div class="gh-legend-dot" style="background:rgba(201,151,58,0.50);"></div>
+          <div class="gh-legend-dot" style="background:rgba(201,151,58,0.75);"></div>
+          <div class="gh-legend-dot" style="background:var(--gold);"></div>
+          <span style="color:var(--text-muted);font-size:0.75rem;">More</span>
+        </div>
+      </div>
+
+      <div class="github-cta" data-reveal="up">
+        <a href="https://github.com/RAHIL631" target="_blank" class="btn-primary" rel="noopener">
+          <i class="fa-brands fa-github"></i> View My GitHub Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section education" aria-label="Education" style="background:var(--bg);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Academic Background</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+
+      <div class="edu-card" data-reveal="up">
+        <div class="edu-card-left">
+          <div class="edu-icon-wrap">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <div class="edu-degree-info">
+            <h3>Bachelor of Engineering</h3>
+            <h4>Computer Science &amp; Engineering with Data Science</h4>
+            <p class="edu-university">
+              <strong>Vemana Institute of Technology</strong><br>
+              <span>Affiliated to Visvesvaraya Technological University (VTU)</span><br>
+              <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Bengaluru, India</span>
+            </p>
+            <div class="edu-duration">
+              <i class="fa-regular fa-calendar"></i> Sep 2023 – Jun 2027
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-card-right">
+          <div class="edu-coursework">
+            <h5>Relevant Coursework</h5>
+            <div class="coursework-pills">
+              <span>Data Structures &amp; Algorithms</span>
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>Database Management</span>
+              <span>Cloud Computing</span>
+              <span>Computer Networks</span>
+              <span>Operating Systems</span>
+              <span>Natural Language Processing</span>
+            </div>
+          </div>
+          <div class="edu-status">
+            <div class="status-badge">
+              <i class="fa-solid fa-circle-check"></i>
+              Currently in Year 3
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <section id="certifications" class="section certifications" aria-label="Certifications" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Verified Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="certs-grid" data-reveal="up">
+
+        <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=4F54B83F21BCA136A28F8918E85EAD546BE37475859C508F71402BC45A31DC5A" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="Oracle Cloud GenAI Professional Certificate">
+          <div class="cert-card-header oracle-cert">
+            <i class="devicon-oracle-original colored cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Oracle Cloud GenAI Professional</h4>
+            <p>Oracle</p>
+            <div class="cert-footer">
+              <span class="cert-year">2024</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.credly.com/badges/894127eb-6951-44a9-8ffc-3c9bfc8fdb66/linked_in_profile" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="IBM AI Fundamentals Certificate">
+          <div class="cert-card-header ibm-cert">
+            <i class="fa-solid fa-robot cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Artificial Intelligence Fundamentals</h4>
+            <p>IBM</p>
+            <div class="cert-footer">
+              <span class="cert-year">2025</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://learn.microsoft.com/en-us/users/rahilhassan-1476/achievements/9y64a7qu" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="Microsoft AI Concepts Certificate">
+          <div class="cert-card-header msft-cert">
+            <i class="fa-brands fa-microsoft cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Introduction to AI Concepts</h4>
+            <p>Microsoft</p>
+            <div class="cert-footer">
+              <span class="cert-year">2025</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.credly.com/badges/ec491ff3-91ca-4e50-8ca8-a388fe549ab0/linked_in_profile" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="Python for Data Science Certificate">
+          <div class="cert-card-header python-cert">
+            <i class="devicon-python-plain colored cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Python for Data Science</h4>
+            <p>Professional Certificate</p>
+            <div class="cert-footer">
+              <span class="cert-year">2023</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://courses.cognitiveclass.ai/certificates/80f3328245d34018a5291cdb2406a8a7" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="Python 101 Data Science Certificate">
+          <div class="cert-card-header cc-cert">
+            <i class="fa-solid fa-code cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Python 101 for Data Science</h4>
+            <p>Cognitive Class / IBM</p>
+            <div class="cert-footer">
+              <span class="cert-year">2025</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd0997785649" target="_blank" class="cert-card tilt-card" rel="noopener" aria-label="be10x AI Workshop Certificate">
+          <div class="cert-card-header workshop-cert">
+            <i class="fa-solid fa-wand-magic-sparkles cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>be10x AI Tool Workshop</h4>
+            <p>be10x</p>
+            <div class="cert-footer">
+              <span class="cert-year">2024</span>
+              <span class="cert-verify"><i class="fa-solid fa-arrow-up-right-from-square"></i> Verify</span>
+            </div>
+          </div>
+        </a>
+
+        <div class="cert-card no-link tilt-card">
+          <div class="cert-card-header genai-cert">
+            <i class="fa-solid fa-brain cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Applied Generative AI</h4>
+            <p>Professional Certification</p>
+            <div class="cert-footer">
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card no-link tilt-card">
+          <div class="cert-card-header prompt-cert">
+            <i class="fa-solid fa-lightbulb cert-icon"></i>
+          </div>
+          <div class="cert-card-body">
+            <h4>Prompt Engineering</h4>
+            <p>Advanced Techniques</p>
+            <div class="cert-footer">
+              <span class="cert-year">2024</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACHIEVEMENTS ===================== -->
+  <section id="achievements" class="section achievements" aria-label="Achievements" style="background:var(--bg);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Highlights</span>
+        <h2 class="section-title">Achievements</h2>
+      </div>
+
+      <div class="achievements-grid" data-reveal="up">
+        <div class="achievement-card">
+          <div class="ach-icon oracle-ach"><i class="devicon-oracle-original colored"></i></div>
+          <h4>Oracle Cloud AI Certified</h4>
+          <p>Passed the Oracle Cloud Generative AI Professional certification — an industry-recognized cloud AI credential.</p>
+          <span class="ach-year">2024</span>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon intern-ach"><i class="fa-solid fa-briefcase"></i></div>
+          <h4>Data Science Internship</h4>
+          <p>Selected as a Data Science Intern at Vaidsys Technologies — delivered ML models with 85%+ accuracy and automated data pipelines.</p>
+          <span class="ach-year">2025</span>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon hack-ach"><i class="fa-solid fa-trophy"></i></div>
+          <h4>Hackathon Participant</h4>
+          <p>Participated in technical hackathons, building working prototypes under 24-hour constraints and collaborating with cross-functional teams.</p>
+          <span class="ach-year">2024</span>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon blockchain-ach"><i class="fa-brands fa-ethereum"></i></div>
+          <h4>MediChain — Major Project</h4>
+          <p>Built a blockchain healthcare records system from scratch — integrating IPFS, Ethereum smart contracts, and an AI clinical decision system.</p>
+          <span class="ach-year">2024–2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section contact" aria-label="Contact" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something Together</h2>
+        <p class="section-subtitle">
+          Whether you're recruiting, collaborating, or just want to talk tech — my inbox is always open.
+        </p>
+      </div>
+
+      <div class="contact-grid" data-reveal="up">
+        <div class="contact-info-col">
+          <div class="contact-intro">
+            <p>
+              I'm actively looking for <strong>internship</strong> and <strong>entry-level software engineering</strong> opportunities.
+              If your team is building something meaningful, I'd love to contribute.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:rahilhassan5697@gmail.com" class="contact-link-item" aria-label="Email Rahil Hassan">
+              <div class="cli-icon email-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="cli-text">
+                <span class="cli-label">Email</span>
+                <span class="cli-value">rahilhassan5697@gmail.com</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cli-arrow"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/rahil-hassan-94327629a" target="_blank" class="contact-link-item" rel="noopener" aria-label="LinkedIn Profile">
+              <div class="cli-icon linkedin-icon"><i class="fa-brands fa-linkedin"></i></div>
+              <div class="cli-text">
+                <span class="cli-label">LinkedIn</span>
+                <span class="cli-value">rahil-hassan-94327629a</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cli-arrow"></i>
+            </a>
+
+            <a href="https://github.com/RAHIL631" target="_blank" class="contact-link-item" rel="noopener" aria-label="GitHub Profile">
+              <div class="cli-icon github-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="cli-text">
+                <span class="cli-label">GitHub</span>
+                <span class="cli-value">RAHIL631</span>
+              </div>
+              <i class="fa-solid fa-arrow-up-right-from-square cli-arrow"></i>
+            </a>
+
+            <div class="contact-link-item no-link">
+              <div class="cli-icon location-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="cli-text">
+                <span class="cli-label">Location</span>
+                <span class="cli-value">Bengaluru, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-availability">
+            <div class="avail-dot"></div>
+            <span>Available for internships &amp; opportunities</span>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="c-name">Your Name</label>
+              <input type="text" id="c-name" name="name" required placeholder="John Smith" autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="c-email">Email Address</label>
+              <input type="email" id="c-email" name="email" required placeholder="john@company.com" autocomplete="email">
+            </div>
+
+            <div class="form-group">
+              <label for="c-subject">Subject</label>
+              <input type="text" id="c-subject" name="subject" required placeholder="Internship Opportunity at Acme Corp">
+            </div>
+
+            <div class="form-group">
+              <label for="c-message">Message</label>
+              <textarea id="c-message" name="message" rows="5" required placeholder="Tell me about the role, team, and what you're building…"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-submit" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">RH</span>
+          <p>Full Stack · AI · Blockchain</p>
+        </div>
+        <div class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://github.com/RAHIL631" target="_blank" aria-label="GitHub" rel="noopener"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/rahil-hassan-94327629a" target="_blank" aria-label="LinkedIn" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:rahilhassan5697@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://www.instagram.com/rahil_hassan__" target="_blank" aria-label="Instagram" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rahil Hassan. Designed &amp; built with passion.</p>
+        <p class="footer-tech">Crafted with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
