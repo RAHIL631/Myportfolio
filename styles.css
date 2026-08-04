@@ -721,7 +721,7 @@ ul { list-style:none; }
   color:var(--text-muted); border:1px solid var(--border);
 }
 
-.project-card-actions { display:flex; gap:0.5rem; }
+.project-card-actions { display:flex; gap:0.5rem; flex-wrap:wrap; }
 .btn-card-gh {
   display:inline-flex; align-items:center; gap:0.375rem;
   font-size:0.8rem; font-weight:700; padding:0.5rem 1rem;
@@ -729,6 +729,15 @@ ul { list-style:none; }
   border:1px solid var(--border-light); transition:all var(--t-base);
 }
 .btn-card-gh:hover { background:var(--gold); color:var(--bg); border-color:var(--gold); transform:translateY(-2px); }
+
+.btn-card-demo {
+  display:inline-flex; align-items:center; gap:0.375rem;
+  font-size:0.8rem; font-weight:700; padding:0.5rem 1rem;
+  border-radius:var(--r-full); background:var(--gold); color:var(--bg);
+  border:1px solid var(--gold); transition:all var(--t-base);
+  box-shadow:var(--shadow-gold);
+}
+.btn-card-demo:hover { background:var(--gold-light); border-color:var(--gold-light); transform:translateY(-2px); color:var(--bg); }
 
 .projects-cta { text-align:center; }
 
